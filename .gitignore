@@ -1,0 +1,9 @@
+derived/
+results/*
+!results/.gitkeep
+slprj/
+*.slxc
+*.autosave
+*.asv
+*.mex*
+.DS_Store
