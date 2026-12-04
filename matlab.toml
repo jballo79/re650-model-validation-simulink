@@ -1,0 +1,13 @@
+name = "RE650 Model Validation"
+
+[folders]
+path = ["models", "models/examples", "src", "scripts", "validation"]
+test = ["tests"]
+
+[project]
+summary = "Uncalibrated third-gear acceleration model and reproducible comparison with recorded OBD data. Requires MATLAB and Simulink R2026b."
+
+[simulink]
+start-simulink = false
+cache-folder = "derived/slcache"
+codegen-folder = "derived/codegen"
